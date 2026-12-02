@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+
+.profile-body {
+    background-color: #000000;
+    padding: 10px;
+    align-items: flex-start;
+  
+}
+
+.profile-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-decoration: none;
+    color: #ffffff;
+    padding: 15px 10px;
+    border-bottom: 1px solid #333333;
+}
+
+.profile-row:first-child {
+    border-top: 1px solid #333333;
+}
+
+.profile-row:hover {
+    background-color: #111111;
+}
+
+
+
+.face {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    transform: rotate(90deg);
+}
+
+.blue {
+    background-color: blue;
+     width: 42px;
+    height: 42px;
+}
+
+.yellow {
+background-color: yellow;
+ width: 42px;
+    height: 42px;
+}
+
+.red {
+background-color: red;
+ width: 42px;
+    height: 42px;
+}
+
+.lightblue {
+background-color: aqua;
+ width: 42px;
+    height: 42px;
+}
+
+.profile-name {
+    font-size: 14px;
+    color: #e0e0e0;
+    font-weight: 500;
+}
+
+
+
+.movies-body {
+    background-color: #000000;
+    padding: 15px;
+}
+
+.movies-header {
+    border-top: 2px dotted #0088ff;
+    border-bottom: 2px dotted #0088ff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.movies-header h1 {
+    color: #ffd700;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.movies-container {
+    max-width: 450px;
+}
+
+
+
+.movie-title {
+    color: #d4a373;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.movie-card {
+    background-color: #262626;
+}
+
+.movie-desc {
+    background-color: #222222;
+    color: #cccccc;
+    font-size: 12px;
+    padding: 10px 12px;
+}
+
+.movie-media {
+    background-color: #383838;
+   
+}
+
+.poster-img {
+    width: 140px;
+    height: 185px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.movie-caption {
+    background-color: #1a1a1a;
+    color: #20c997;
+    font-size: 11px;
+    padding: 8px 12px;
+    font-weight: bold;
+    border-top: 1px solid #2a2a2a;
+}

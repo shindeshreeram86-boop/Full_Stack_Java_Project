@@ -1,0 +1,51 @@
+
+body{
+    font-family: "Quicksand", sans-serif;;
+}
+
+
+
+h1{
+    text-align:center;
+    color : #0B1A82;
+}
+.para{
+    text-align: center;
+}
+#popular{
+    text-align: center;
+    color : green;
+    text-decoration: underline;
+}
+#c1{
+    background-color: #6ED0F6;
+    width: 538px;
+    height: 247.375px;
+    border-radius: 16px;
+}
+div p{
+    color: #58798E;
+}
+
+h3,h4{
+    color: #037324;
+}
+li{
+    color: #8B1318;
+}
+h2{
+    color: #037324;
+}
+.foot{
+    text-align: center;
+    color: #8B1318;
+}
+a{
+    text-decoration: none;
+}
+.tips p::before{
+    content : "Tips:";
+    color :#037324;
+    font-size: large;
+
+}
